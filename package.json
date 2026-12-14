@@ -18,7 +18,7 @@
   "dependencies": {
     "browser-git-ops": "^0.0.5",
     "date-fns": "^4.1.0",
-    "js-yaml": "^4.1.1",
+    "js-yaml": "^4.3.0",
     "lucide-vue-next": "^0.562.0",
     "pinia": "^3.0.4",
     "uuid": "^13.0.0",
