@@ -1,7 +1,7 @@
 {
   "name": "state-matrix-web",
   "private": true,
-  "version": "0.0.1",
+  "version": "0.0.2",
   "type": "module",
   "scripts": {
     "dev": "vite",
@@ -63,7 +63,7 @@
       "jest": "$jest",
       "babel-jest": "$babel-jest"
     },
-    "glob": "^14.0.6",
+    "glob": "^15.0.20",
     "test-exclude": {
       "minimatch": "^11.0.31"
     },
