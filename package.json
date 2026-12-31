@@ -65,10 +65,10 @@
     },
     "glob": "^14.0.6",
     "test-exclude": {
-      "minimatch": "^11.0.8"
+      "minimatch": "^11.0.31"
     },
     "editorconfig": {
-      "minimatch": "^11.0.8"
+      "minimatch": "^11.0.31"
     },
     "@histoire/app": "1.0.0-beta.1",
     "@histoire/controls": "1.0.0-beta.1",
